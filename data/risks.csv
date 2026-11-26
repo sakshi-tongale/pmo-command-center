@@ -1,0 +1,46 @@
+risk_id,project_id,description,probability,impact,score,owner,status,raised_date
+R001,P001,Low user adoption,2,3,6,Vikram Joshi,Closed,2026-10-01
+R002,P016,Data quality issues in source systems,2,5,10,Neha Kulkarni,Mitigated,2026-10-04
+R003,P018,Low user adoption,3,4,12,Neha Kulkarni,Open,2026-10-24
+R004,P017,Budget overrun due to licence costs,2,1,2,Neha Kulkarni,Open,2026-09-15
+R005,P005,Data quality issues in source systems,2,5,10,Aarav Sharma,Open,2026-08-26
+R006,P018,Scope creep from stakeholders,1,2,2,Neha Kulkarni,Closed,2026-08-06
+R007,P015,Low user adoption,3,1,3,Vikram Joshi,Open,2026-08-31
+R008,P015,Low user adoption,4,2,8,Vikram Joshi,Open,2026-07-28
+R009,P002,Security compliance gap,5,5,25,Vikram Joshi,Open,2026-09-25
+R010,P018,Scope creep from stakeholders,4,2,8,Neha Kulkarni,Open,2026-09-30
+R011,P016,Delayed requirement sign-off,3,4,12,Neha Kulkarni,Open,2026-08-23
+R012,P010,Key resource attrition,1,1,1,Priya Nair,Open,2026-10-12
+R013,P009,Data quality issues in source systems,1,2,2,Aarav Sharma,Open,2026-09-28
+R014,P008,Vendor delivery delay,2,4,8,Priya Nair,Open,2026-10-24
+R015,P018,Low user adoption,1,4,4,Neha Kulkarni,Open,2026-09-02
+R016,P011,Scope creep from stakeholders,5,1,5,Vikram Joshi,Closed,2026-08-08
+R017,P017,Delayed requirement sign-off,2,2,4,Neha Kulkarni,Open,2026-10-28
+R018,P009,Vendor delivery delay,4,1,4,Aarav Sharma,Open,2026-10-06
+R019,P015,Integration with legacy system failing,3,4,12,Vikram Joshi,Open,2026-08-23
+R020,P004,Vendor delivery delay,5,4,20,Priya Nair,Open,2026-10-28
+R021,P010,Low user adoption,1,5,5,Priya Nair,Open,2026-10-15
+R022,P002,Infrastructure not ready,1,1,1,Vikram Joshi,Open,2026-07-30
+R023,P009,Key resource attrition,5,2,10,Aarav Sharma,Closed,2026-11-14
+R024,P014,Infrastructure not ready,2,1,2,Aarav Sharma,Open,2026-08-06
+R025,P005,Scope creep from stakeholders,2,4,8,Aarav Sharma,Closed,2026-09-13
+R026,P009,Infrastructure not ready,2,5,10,Aarav Sharma,Open,2026-11-14
+R027,P012,Infrastructure not ready,4,5,20,Neha Kulkarni,Open,2026-07-28
+R028,P016,Budget overrun due to licence costs,3,2,6,Neha Kulkarni,Open,2026-10-05
+R029,P015,Security compliance gap,2,3,6,Vikram Joshi,Open,2026-08-20
+R030,P015,Security compliance gap,1,1,1,Vikram Joshi,Mitigated,2026-09-13
+R031,P016,Low user adoption,1,1,1,Neha Kulkarni,Open,2026-10-22
+R032,P007,Scope creep from stakeholders,2,3,6,Rohan Deshmukh,Closed,2026-10-08
+R033,P016,Security compliance gap,3,2,6,Neha Kulkarni,Closed,2026-08-26
+R034,P013,Low user adoption,3,5,15,Vikram Joshi,Open,2026-08-12
+R035,P002,Scope creep from stakeholders,5,3,15,Vikram Joshi,Closed,2026-11-07
+R036,P008,Scope creep from stakeholders,3,1,3,Priya Nair,Mitigated,2026-11-05
+R037,P013,Infrastructure not ready,3,3,9,Vikram Joshi,Open,2026-10-12
+R038,P012,Low user adoption,2,3,6,Neha Kulkarni,Open,2026-08-01
+R039,P015,Delayed requirement sign-off,1,1,1,Vikram Joshi,Closed,2026-11-19
+R040,P006,Vendor delivery delay,1,3,3,Rohan Deshmukh,Mitigated,2026-10-22
+R041,P018,Low user adoption,2,4,8,Neha Kulkarni,Mitigated,2026-09-14
+R042,P010,Scope creep from stakeholders,1,1,1,Priya Nair,Closed,2026-08-28
+R043,P013,Key resource attrition,2,5,10,Vikram Joshi,Closed,2026-09-11
+R044,P010,Delayed requirement sign-off,5,2,10,Priya Nair,Open,2026-10-16
+R045,P015,Budget overrun due to licence costs,3,1,3,Vikram Joshi,Open,2026-10-24

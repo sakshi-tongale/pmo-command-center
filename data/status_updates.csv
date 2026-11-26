@@ -1,0 +1,69 @@
+update_id,project_id,update_date,percent_complete,submitted_by,comment
+U001,P001,2026-11-23,76.0,Vikram Joshi,Resource crunch
+U002,P001,2026-11-16,73.0,Vikram Joshi,On track
+U003,P001,2026-11-09,70.0,Vikram Joshi,Resource crunch
+U004,P001,2026-11-02,67.0,Vikram Joshi,Resource crunch
+U005,P002,2026-11-03,19.4,Vikram Joshi,Resource crunch
+U006,P002,2026-10-27,16.4,Vikram Joshi,Resource crunch
+U007,P002,2026-10-19,13.399999999999999,Vikram Joshi,Waiting on client inputs
+U008,P002,2026-10-14,10.399999999999999,Vikram Joshi,Vendor delay under discussion
+U009,P003,2026-11-03,83.0,Neha Kulkarni,Waiting on client inputs
+U010,P003,2026-10-26,80.0,Neha Kulkarni,UAT in progress
+U011,P003,2026-10-20,77.0,Neha Kulkarni,Vendor delay under discussion
+U012,P003,2026-10-12,74.0,Neha Kulkarni,On track
+U013,P004,2026-11-24,84.0,Priya Nair,Waiting on client inputs
+U014,P004,2026-11-17,81.0,Priya Nair,UAT in progress
+U015,P004,2026-11-09,78.0,Priya Nair,Resource crunch
+U016,P004,2026-11-03,75.0,Priya Nair,Vendor delay under discussion
+U017,P005,2026-11-16,30.799999999999997,Aarav Sharma,Waiting on client inputs
+U018,P005,2026-11-09,27.799999999999997,Aarav Sharma,Vendor delay under discussion
+U019,P005,2026-11-02,24.799999999999997,Aarav Sharma,Waiting on client inputs
+U020,P005,2026-10-26,21.799999999999997,Aarav Sharma,On track
+U021,P006,2026-11-23,66.5,Rohan Deshmukh,UAT in progress
+U022,P006,2026-11-17,63.5,Rohan Deshmukh,On track
+U023,P006,2026-11-11,60.5,Rohan Deshmukh,Resource crunch
+U024,P006,2026-11-04,57.5,Rohan Deshmukh,Waiting on client inputs
+U025,P007,2026-11-25,92.0,Rohan Deshmukh,On track
+U026,P007,2026-11-18,89.0,Rohan Deshmukh,Vendor delay under discussion
+U027,P007,2026-11-09,86.0,Rohan Deshmukh,On track
+U028,P007,2026-11-03,83.0,Rohan Deshmukh,Vendor delay under discussion
+U029,P008,2026-11-02,20.5,Priya Nair,Waiting on client inputs
+U030,P008,2026-10-26,17.5,Priya Nair,Vendor delay under discussion
+U031,P008,2026-10-20,14.5,Priya Nair,Vendor delay under discussion
+U032,P008,2026-10-14,11.5,Priya Nair,Waiting on client inputs
+U033,P009,2026-11-02,31.9,Aarav Sharma,On track
+U034,P009,2026-10-28,28.9,Aarav Sharma,Vendor delay under discussion
+U035,P009,2026-10-21,25.9,Aarav Sharma,Waiting on client inputs
+U036,P009,2026-10-12,22.9,Aarav Sharma,UAT in progress
+U037,P010,2026-11-18,38.6,Priya Nair,UAT in progress
+U038,P010,2026-11-11,35.6,Priya Nair,On track
+U039,P010,2026-11-03,32.6,Priya Nair,Waiting on client inputs
+U040,P010,2026-10-27,29.6,Priya Nair,UAT in progress
+U041,P011,2026-11-09,79.0,Vikram Joshi,Resource crunch
+U042,P011,2026-11-03,76.0,Vikram Joshi,UAT in progress
+U043,P011,2026-10-26,73.0,Vikram Joshi,UAT in progress
+U044,P011,2026-10-20,70.0,Vikram Joshi,UAT in progress
+U045,P012,2026-11-18,36.4,Neha Kulkarni,Vendor delay under discussion
+U046,P012,2026-11-10,33.4,Neha Kulkarni,Resource crunch
+U047,P012,2026-11-04,30.4,Neha Kulkarni,Resource crunch
+U048,P012,2026-10-26,27.4,Neha Kulkarni,Vendor delay under discussion
+U049,P013,2026-11-04,62.400000000000006,Vikram Joshi,Resource crunch
+U050,P013,2026-10-27,59.400000000000006,Vikram Joshi,On track
+U051,P013,2026-10-19,56.400000000000006,Vikram Joshi,Resource crunch
+U052,P013,2026-10-14,53.400000000000006,Vikram Joshi,Resource crunch
+U053,P014,2026-11-24,42.4,Aarav Sharma,UAT in progress
+U054,P014,2026-11-18,39.4,Aarav Sharma,Waiting on client inputs
+U055,P014,2026-11-11,36.4,Aarav Sharma,Waiting on client inputs
+U056,P014,2026-11-03,33.4,Aarav Sharma,Waiting on client inputs
+U057,P016,2026-11-04,47.1,Neha Kulkarni,On track
+U058,P016,2026-10-27,44.1,Neha Kulkarni,Vendor delay under discussion
+U059,P016,2026-10-20,41.1,Neha Kulkarni,UAT in progress
+U060,P016,2026-10-13,38.1,Neha Kulkarni,Vendor delay under discussion
+U061,P017,2026-11-25,59.8,Neha Kulkarni,Vendor delay under discussion
+U062,P017,2026-11-17,56.8,Neha Kulkarni,UAT in progress
+U063,P017,2026-11-09,53.8,Neha Kulkarni,On track
+U064,P017,2026-11-02,50.8,Neha Kulkarni,Vendor delay under discussion
+U065,P018,2026-11-18,56.5,Neha Kulkarni,Resource crunch
+U066,P018,2026-11-10,53.5,Neha Kulkarni,Vendor delay under discussion
+U067,P018,2026-11-03,50.5,Neha Kulkarni,UAT in progress
+U068,P018,2026-10-26,47.5,Neha Kulkarni,UAT in progress

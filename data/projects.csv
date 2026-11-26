@@ -1,0 +1,19 @@
+project_id,name,manager,department,client,start_date,end_date,budget,actual_cost,percent_complete,phase,priority
+P001,ERP Migration,Vikram Joshi,Finance,Orion Pharma,2026-07-31,2027-01-03,69.5,50.2,76.0,Initiation,Medium
+P002,Customer Portal Revamp,Vikram Joshi,HR,Zenith Auto,2026-09-10,2027-02-14,59.4,18.2,28.4,Initiation,Low
+P003,Data Warehouse Build,Neha Kulkarni,Supply Chain,Meridian Bank,2026-02-24,2026-09-18,126.1,140.9,92.0,Initiation,Medium
+P004,HR Self-Service App,Priya Nair,Finance,BlueWave Logistics,2026-05-07,2026-11-12,192.3,161.8,84.0,Initiation,Medium
+P005,Invoice Automation,Aarav Sharma,IT,BlueWave Logistics,2026-05-14,2027-05-05,151.4,55.8,33.8,Testing,Low
+P006,Sales CRM Rollout,Rohan Deshmukh,Finance,Apex Retail,2026-03-25,2027-01-16,146.8,85.0,66.5,Planning,High
+P007,Inventory Tracking System,Rohan Deshmukh,HR,Zenith Auto,2026-03-16,2026-10-23,134.4,125.4,92.0,Execution,Medium
+P008,Cloud Cost Optimization,Priya Nair,Sales,BlueWave Logistics,2026-08-21,2027-06-22,50.8,17.6,29.5,Planning,Low
+P009,Compliance Reporting Suite,Aarav Sharma,Operations,Meridian Bank,2026-06-06,2027-04-27,171.7,84.3,40.9,Planning,Medium
+P010,Vendor Onboarding Portal,Priya Nair,Supply Chain,Meridian Bank,2026-08-24,2027-03-16,177.7,73.3,41.6,Testing,High
+P011,Mobile Field App,Vikram Joshi,Sales,BlueWave Logistics,2026-05-14,2026-11-15,154.1,143.1,85.0,Testing,High
+P012,BI Dashboard Program,Neha Kulkarni,Supply Chain,Apex Retail,2026-07-18,2027-04-24,36.4,12.5,39.4,Initiation,Low
+P013,Helpdesk Modernization,Vikram Joshi,Operations,Orion Pharma,2026-02-22,2026-12-21,89.3,71.3,71.4,Testing,High
+P014,Payroll Integration,Aarav Sharma,Operations,Meridian Bank,2026-07-30,2027-06-19,116.7,48.0,42.4,Execution,High
+P015,Warehouse Automation,Vikram Joshi,HR,Orion Pharma,2026-02-06,2026-07-06,177.7,172.1,100.0,Closed,High
+P016,Contract Management Tool,Neha Kulkarni,IT,Orion Pharma,2026-04-27,2027-04-27,111.4,58.7,56.1,Execution,High
+P017,Expense Management App,Neha Kulkarni,Finance,Apex Retail,2026-04-14,2027-01-14,40.1,24.3,59.8,Execution,Low
+P018,Training LMS Rollout,Neha Kulkarni,Supply Chain,Meridian Bank,2026-08-17,2027-02-04,107.5,56.3,59.5,Planning,Low
